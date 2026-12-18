@@ -1,8 +1,8 @@
 :root {
-  --bg: #111111;
-  --fg: #d8d8d0;
-  --dim: #7a7a72;
-  --link: #8fd3ff;
+  --bg: #f1f1ed;
+  --fg: #1d1d1b;
+  --dim: #66665f;
+  --link: #0a58b0;
 }
 
 * { box-sizing: border-box; }
