@@ -3,82 +3,54 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0f0a">
+<meta name="theme-color" content="#111111">
 <title>Projects · davidchick.com</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="screen">
-  <header class="status">
-    <span>DAVIDCHICK.COM BBS</span>
-    <span class="hide-sm">NODE 1 · 2400 BAUD</span>
-    <span id="clock">--:--</span>
-  </header>
+<main class="term">
+  <h1 class="sr-only">Projects by David Chick</h1>
 
-  <section class="banner" aria-label="Projects">
-<pre aria-hidden="true">
- ___  ___  ___      _ ___ ___ _____ ___
-| _ \| _ \/ _ \  _ | | __/ __|_   _/ __|
-|  _/|   / (_) || || | _| (__  | | \__ \
-|_|  |_|_\\___/  \__/|___\___| |_| |___/
-</pre>
-    <h1 class="sr-only">Projects</h1>
-    <p class="sub">Games, toys and tools by David Chick</p>
-  </section>
+  <p><span class="ps">ftp&gt;</span> open davidchick.com</p>
+  <p class="srv">Connected to davidchick.com.</p>
+  <p class="srv">220 Projects by David Chick. Games, toys and tools.</p>
+  <p><span class="ps">ftp&gt;</span> cd /projects</p>
+  <p class="srv">250 CWD command successful.</p>
+  <p><span class="ps">ftp&gt;</span> ls -l</p>
+  <p class="srv">150 Opening ASCII mode data connection.</p>
 
-  <p class="log" id="log">
-    <span>CONNECT 2400</span>
-    <span>WELCOME, CALLER. 4 FILES ONLINE.</span>
-  </p>
+  <ul class="ls">
+    <li><a href="/rabbithole/">
+      <span class="perm">drwxr-xr-x</span>
+      <span class="date">Dec 17 2026</span>
+      <span class="name">rabbithole/</span>
+      <span class="desc">Explore music, one link at a time</span>
+    </a></li>
+    <li><a href="/AsteriskOids/">
+      <span class="perm">drwxr-xr-x</span>
+      <span class="date">Jan 09 2025</span>
+      <span class="name">AsteriskOids/</span>
+      <span class="desc">Arcade shooter. Arrows steer, space fires</span>
+    </a></li>
+    <li><a href="/tictactoe/">
+      <span class="perm">drwxr-xr-x</span>
+      <span class="date">Dec 17 2026</span>
+      <span class="name">tictactoe/</span>
+      <span class="desc">Play a friend or an unbeatable computer</span>
+    </a></li>
+    <li><a href="/torodel-calculator/">
+      <span class="perm">drwxr-xr-x</span>
+      <span class="date">Dec 17 2026</span>
+      <span class="name">torodel-calculator/</span>
+      <span class="desc">Nightly usage fees for a stay at Torodel</span>
+    </a></li>
+  </ul>
 
-  <nav aria-label="Projects">
-    <div class="rule"><span>MAIN MENU</span></div>
-    <ol class="menu" id="menu">
-      <li>
-        <a href="/rabbithole/" data-key="1">
-          <span class="key">[1]</span>
-          <span class="name">RABBITHOLE</span>
-          <span class="tag">MUSIC</span>
-          <span class="desc">Go down the rabbit hole and explore music, one link at a time.</span>
-        </a>
-      </li>
-      <li>
-        <a href="/AsteriskOids/" data-key="2">
-          <span class="key">[2]</span>
-          <span class="name">ASTERISKOIDS</span>
-          <span class="tag">GAME</span>
-          <span class="desc">Blast asterisks in the void. Arrow keys steer, spacebar fires.</span>
-        </a>
-      </li>
-      <li>
-        <a href="/tictactoe/" data-key="3">
-          <span class="key">[3]</span>
-          <span class="name">TIC TAC TOE</span>
-          <span class="tag">GAME</span>
-          <span class="desc">Play a friend, or the computer on Easy or Unbeatable.</span>
-        </a>
-      </li>
-      <li>
-        <a href="/torodel-calculator/" data-key="4">
-          <span class="key">[4]</span>
-          <span class="name">TORODEL CALC</span>
-          <span class="tag">TOOL</span>
-          <span class="desc">Work out the nightly usage fees for a stay at Torodel.</span>
-        </a>
-      </li>
-    </ol>
-    <div class="rule"></div>
-  </nav>
-
-  <footer class="prompt">
-    <label for="cmd">SELECT [1-4]:</label>
-    <span class="cursor" aria-hidden="true">█</span>
-    <input id="cmd" maxlength="1" autocomplete="off" inputmode="numeric" aria-label="Type a menu number">
-  </footer>
-</div>
-<script src="app.js"></script>
+  <p class="srv">226 Transfer complete. 4 items.</p>
+  <p><span class="ps">ftp&gt;</span> <span class="cursor" aria-hidden="true">_</span></p>
+</main>
 </body>
 </html>
