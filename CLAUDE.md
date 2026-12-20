@@ -36,6 +36,8 @@ Afterwards, check the live URLs with `curl -s -o /dev/null -w '%{http_code}'`. C
 | AsteriskOids/ | `/AsteriskOids/` | Server only |
 | tictactoe/ | `/tictactoe/` | `../first/tic-tac-toe/index.html` (repo `davidchick/tic-tac-toe`) |
 | torodel-calculator/ | `/torodel-calculator/` | `index.html`, `styles.css` and `app.js` from `../torodel-usage-calculator` (repo `davidchick/torodel-usage-calculator`, also on GitHub Pages) |
+| RamenProximity/ | `/RamenProximity/` | Server only (static Vite build) |
+| GroceryPrices/ | `/GroceryPrices/` | Server only (Node/Express via Passenger, app in `~/apps/GroceryPrices`) |
 
 `tictactoe` and `torodel-calculator` on the server are copies, so re-upload them when their source changes. Leave the older `/torodel` and `/UsageCalc` folders on the server alone: they are unrelated.
 
